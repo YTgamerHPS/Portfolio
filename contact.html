@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://*.workers.dev; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Contact | YTgamerHPS</title>
 <meta name="description" content="Contact YTgamerHPS through Discord or Instagram.">
@@ -31,14 +31,16 @@
 <article class="card"><h3>Discord</h3><p>YTgamerHPS</p><a class="btn" href="https://discord.gg/PRkxFAvCd4" target="_blank" rel="noopener noreferrer">Join My Discord</a></article>
 <article class="card"><h3>Instagram</h3><p>@ytgamerhps</p><a class="btn" href="https://www.instagram.com/ytgamerhps?gwpx=ZGI0ZWFpaWYwN3R6" target="_blank" rel="noopener noreferrer">Visit Instagram</a></article></div>
 <article class="card"><h3>Project Inquiry</h3>
-<p class="note">This form does not send anything: it has no secure backend yet. It prepares your message so you can copy it and send it to me on Discord or Instagram.</p>
+<p class="note" id="note">This form does not send anything: it has no secure backend yet. It prepares your message so you can copy it and send it to me on Discord or Instagram.</p>
 <form id="inquiry" novalidate>
 <label for="name">Name</label><input id="name" maxlength="80" autocomplete="name" required><p class="error" id="name-error"></p>
 <label for="user">Discord username</label><input id="user" maxlength="40" required><p class="error" id="user-error"></p>
 <label for="type">Type of project</label><select id="type" required><option value="">Choose one</option><option>Discord Server Development</option><option>Minecraft Server Development</option><option>Discord Bot Development</option><option>Website Development</option><option>Something else</option></select><p class="error" id="type-error"></p>
 <label for="desc">Project description</label><textarea id="desc" rows="5" maxlength="1200" required></textarea><p class="error" id="desc-error"></p>
 <label for="extra">Additional details (optional)</label><textarea id="extra" rows="3" maxlength="500"></textarea><p class="error" id="extra-error"></p>
-<button class="btn" type="submit">Prepare My Message</button></form>
+<div id="captcha"></div>
+<p class="error" id="send-status" role="status"></p>
+<button class="btn" type="submit" id="send">Prepare My Message</button></form>
 <div id="result" hidden><label for="out">Your message (not sent yet)</label><textarea id="out" rows="9" readonly></textarea>
 <button class="btn" type="button" id="copy">Copy Message</button> <a class="btn ghost" href="https://discord.gg/PRkxFAvCd4" target="_blank" rel="noopener noreferrer">Open Discord</a><p id="status" role="status"></p></div>
 <noscript><p>The form needs JavaScript. Please message me on Discord.</p></noscript></article></section></main>
