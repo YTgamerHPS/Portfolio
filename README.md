@@ -9,7 +9,7 @@ Plain HTML, CSS and JavaScript. No build step and no API keys.
 
 ## Before publishing
 - Add your photo as `photo.jpg` (portrait, about 1200 x 1500). The name is case sensitive.
-- Replace `https://YOUR-USERNAME.github.io/YOUR-REPO/` with your real address in the .html files, robots.txt and sitemap.xml.
+- The site address is set to https://ytgamerhps.online/.
 
 ## Editing
 Projects are in `projects.js`.
